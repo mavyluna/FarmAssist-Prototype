@@ -1,0 +1,2 @@
+/* --- IGNORE --- */
+export default {}
